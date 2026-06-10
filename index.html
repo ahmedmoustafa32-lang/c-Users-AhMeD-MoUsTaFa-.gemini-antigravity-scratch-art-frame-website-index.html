@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="شركة آرت فريم لتصوير المؤتمرات وتوثيق الجمعيات وتصوير الأفراح، بالإضافة إلى أنشطة الفنون والموسيقى والألعاب للأطفال والكبار.">
+    <title data-i18n="site-title">آرت فريم | إطار الإبداع والتوثيق الاحترافي</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor Frame Effect -->
+    <div class="cursor-frame" id="cursorFrame"></div>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#" class="logo-wrap">
+                <img src="assets/logo.jpg" alt="Art Frame Logo" class="logo-img-tag">
+                <div class="logo">
+                    <span class="logo-text">ART <span class="logo-highlight">FRAME</span></span>
+                    <span class="logo-sub" data-i18n="logo-sub">آرت فريم</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active" data-i18n="nav-home">الرئيسية</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav-services">الخدمات</a></li>
+                    <li><a href="#academy" class="nav-link" data-i18n="nav-academy">برنامج رسمة وحكاية</a></li>
+                    <li><a href="#games" class="nav-link" data-i18n="nav-games">الترفيه والألعاب</a></li>
+                    <li><a href="#gallery" class="nav-link" data-i18n="nav-gallery">معرض الأعمال</a></li>
+                    <li><a href="#booking" class="nav-link" data-i18n="nav-booking">احجز الآن</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="lang-switch-btn" id="langSwitchBtn" aria-label="Switch Language">
+                    <span class="lang-icon">🌐</span>
+                    <span class="lang-label" id="langLabel">English</span>
+                </button>
+                <a href="#booking" class="cta-btn btn-primary" data-i18n="btn-book">حجز موعد</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tag" data-i18n="hero-tag">أهلاً بكم في آرت فريم</span>
+                <h1 class="hero-title" data-i18n="hero-title">نؤطر إبداعك، ونوثق لحظاتك المميزة بأعلى احترافية</h1>
+                <p class="hero-desc" data-i18n="hero-desc">المكان الأول المتكامل لتصوير المؤتمرات وتوثيق فعاليات الجمعيات وتغطية الأفراح، مع تقديم ورش الفنون، الرسم، الموسيقى، المونتاج والألعاب الترفيهية لجميع الأعمار.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn btn-primary btn-lg" data-i18n="hero-btn-services">استكشف خدماتنا</a>
+                    <a href="#booking" class="btn btn-outline btn-lg" data-i18n="hero-btn-booking">سجل في الأنشطة</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="frame-container">
+                    <div class="outer-frame">
+                        <div class="inner-frame">
+                            <img src="assets/hero_main.jpg" alt="Art Frame Creative Hub" id="heroImage" class="frame-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (Photography & Documentation) -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="services-tag">خدمات الاحتراف</span>
+                <h2 class="section-title" data-i18n="services-title">التصوير والتوثيق والإنتاج الفني</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc" data-i18n="services-desc">نوفر تغطية بصرية شاملة للمؤسسات والجمعيات والأفراد بأحدث كاميرات السينما وعدسات التصوير.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Conferences & Associations -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="assets/service_conference.jpg" alt="Conferences & Associations Documentation" class="service-img">
+                        <div class="service-icon-floating">
+                            <!-- SVG Camera Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-name" data-i18n="service-conf-title">تصوير المؤتمرات وتوثيق الجمعيات</h3>
+                        <p class="service-text" data-i18n="service-conf-desc">تغطية شاملة للمؤتمرات، ورش العمل، المبادرات والفعاليات الرسمية للجمعيات الأهلية والخيرية والمؤسسات. إنتاج تقارير مرئية وتوثيقية باحترافية تامة تناسب وسائل الإعلام والتقارير السنوية.</p>
+                        <ul class="service-features">
+                            <li data-i18n="service-conf-f1">تغطية فوتوغرافية وفيديو بدقة 4K</li>
+                            <li data-i18n="service-conf-f2">إنتاج أفلام وثائقية وتلخيصية للفعالية</li>
+                            <li data-i18n="service-conf-f3">البث المباشر (Live Streaming) للمنصات</li>
+                        </ul>
+                        <a href="#booking" class="service-link" data-i18n="service-link-text">طلب الخدمة ←</a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Weddings & Events -->
+                <div class="service-card">
+                    <div class="service-img-wrap">
+                        <img src="assets/service_wedding.jpg" alt="Weddings & Events Photography" class="service-img">
+                        <div class="service-icon-floating">
+                            <!-- SVG Heart/Love Icon -->
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <h3 class="service-name" data-i18n="service-wed-title">تصوير الأفراح والمناسبات الخاصة</h3>
+                        <p class="service-text" data-i18n="service-wed-desc">تخليد أجمل لحظات العمر بلمسة سينمائية وفنية. نصنع من تفاصيل زفافك قصة بصرية تروى مدى الحياة بأحدث تقنيات الإضاءة والتصوير والديكورات الفنية المبتكرة.</p>
+                        <ul class="service-features">
+                            <li data-i18n="service-wed-f1">تصوير سينمائي للزفاف (Cinematography)</li>
+                            <li data-i18n="service-wed-f2">جلسات تصوير خارجية (Outdoor Sessions)</li>
+                            <li data-i18n="service-wed-f3">تصميم ألبومات صور رقمية وورقية فاخرة</li>
+                        </ul>
+                        <a href="#booking" class="service-link" data-i18n="service-link-text">طلب الخدمة ←</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academy Section (Creative Workshops & Activities) -->
+    <section class="academy-section" id="academy">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag-light" data-i18n="academy-tag">برنامج رسمة وحكاية</span>
+                <h2 class="section-title text-white" data-i18n="academy-title">ورش عمل رسمة وحكاية</h2>
+                <div class="section-divider-light"></div>
+                <p class="section-desc text-gray" data-i18n="academy-desc">برامج وأنشطة مميزة مصممة لتنمية مهارات الأطفال، الشباب، والكبار على أيدي أمهر المدربين المتخصصين.</p>
+            </div>
+
+            <div class="academy-grid">
+                <!-- Card 1: Drawing -->
+                <div class="academy-card drawing">
+                    <div class="academy-img-wrap">
+                        <img src="assets/academy_drawing.jpg" alt="Drawing classes" class="academy-img">
+                        <div class="academy-tag-badge" data-i18n="badge-art">رسم وفنون</div>
+                    </div>
+                    <div class="academy-details">
+                        <h3 class="academy-card-title" data-i18n="acad-draw-title">تعليم الرسم والفنون التشكيلية</h3>
+                        <p class="academy-card-text" data-i18n="acad-draw-desc">تعلم أساسيات الرسم بالرصاص، الفحم، الألوان الزيتية، والمائية. نساعدك على استكشاف إبداعك وصقل موهبتك الفنية.</p>
+                        <div class="academy-groups">
+                            <span class="group-label" data-i18n="acad-group-label">الفئات:</span>
+                            <span class="group-tag" data-i18n="group-kids">أطفال</span>
+                            <span class="group-tag" data-i18n="group-youth">شباب</span>
+                            <span class="group-tag" data-i18n="group-adults">كبار</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Music -->
+                <div class="academy-card music">
+                    <div class="academy-img-wrap">
+                        <img src="assets/academy_music.jpg" alt="Music classes" class="academy-img">
+                        <div class="academy-tag-badge" data-i18n="badge-music">موسيقى</div>
+                    </div>
+                    <div class="academy-details">
+                        <h3 class="academy-card-title" data-i18n="acad-music-title">تعليم الموسيقى والعزف</h3>
+                        <p class="academy-card-text" data-i18n="acad-music-desc">دروس تفاعلية لتعلم العزف على البيانو، الجيتار، الكمان، والعود، إلى جانب تدريبات الصوت والفوكاليز وتطوير الأذن الموسيقية.</p>
+                        <div class="academy-groups">
+                            <span class="group-label" data-i18n="acad-group-label">الفئات:</span>
+                            <span class="group-tag" data-i18n="group-kids">أطفال</span>
+                            <span class="group-tag" data-i18n="group-youth">شباب</span>
+                            <span class="group-tag" data-i18n="group-adults">كبار</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Photography -->
+                <div class="academy-card photography">
+                    <div class="academy-img-wrap">
+                        <img src="assets/academy_photography.jpg" alt="Photography classes" class="academy-img">
+                        <div class="academy-tag-badge" data-i18n="badge-photo">تصوير</div>
+                    </div>
+                    <div class="academy-details">
+                        <h3 class="academy-card-title" data-i18n="acad-photo-title">التصوير الفوتوغرافي وصناعة الصورة</h3>
+                        <p class="academy-card-text" data-i18n="acad-photo-desc">ورش تفصيلية لتعلم كيفية استخدام الكاميرات الاحترافية والهواتف الذكية، ضبط الإضاءة، توزيع العناصر، وتصوير البورتريه والشارع.</p>
+                        <div class="academy-groups">
+                            <span class="group-label" data-i18n="acad-group-label">الفئات:</span>
+                            <span class="group-tag" data-i18n="group-youth">شباب</span>
+                            <span class="group-tag" data-i18n="group-adults">كبار</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Video Editing -->
+                <div class="academy-card editing">
+                    <div class="academy-img-wrap">
+                        <img src="assets/academy_editing.jpg" alt="Video editing classes" class="academy-img">
+                        <div class="academy-tag-badge" data-i18n="badge-editing">مونتاج</div>
+                    </div>
+                    <div class="academy-details">
+                        <h3 class="academy-card-title" data-i18n="acad-edit-title">المونتاج وصناعة المحتوى المرئي</h3>
+                        <p class="academy-card-text" data-i18n="acad-edit-desc">تعلم مهارات المونتاج باستخدام أشهر البرامج الاحترافية، دمج الأصوات، المؤثرات البصرية وتعديل الألوان لإنتاج فيديوهات جذابة.</p>
+                        <div class="academy-groups">
+                            <span class="group-label" data-i18n="acad-group-label">الفئات:</span>
+                            <span class="group-tag" data-i18n="group-youth">شباب</span>
+                            <span class="group-tag" data-i18n="group-adults">كبار</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games & Entertainment Section -->
+    <section class="games-section" id="games">
+        <div class="container">
+            <div class="games-flex">
+                <div class="games-content">
+                    <span class="section-tag" data-i18n="games-tag">عالم المرح والألعاب</span>
+                    <h2 class="section-title" data-i18n="games-title">أنشطة وألعاب ترفيهية للأطفال والكبار</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-desc" data-i18n="games-desc">نوفر مساحة ترفيهية متكاملة مليئة بالأنشطة العقلية والبدنية والإلكترونية لجميع الفئات العمرية لقضاء وقت ممتع وبناء العلاقات وتنمية التفكير.</p>
+                    
+                    <div class="games-tabs">
+                        <div class="game-item">
+                            <div class="game-icon">🎨</div>
+                            <div class="game-info-sub">
+                                <h4 data-i18n="game-kids-title">ألعاب وأنشطة الأطفال</h4>
+                                <p data-i18n="game-kids-desc">ألعاب تنمية المهارات، بازل وأحاجي، رسم على الوجه، ألعاب حركية تفاعلية، وأنشطة يدوية فنية آمنة.</p>
+                            </div>
+                        </div>
+
+                        <div class="game-item">
+                            <div class="game-icon">🎮</div>
+                            <div class="game-info-sub">
+                                <h4 data-i18n="game-adults-title">ألعاب وتحديات الشباب والكبار</h4>
+                                <p data-i18n="game-adults-desc">بطولات الألعاب اللوحية (Board Games)، ألعاب الواقع الافتراضي (VR)، وتحديات ذهنية جماعية لبناء مهارات العمل الجماعي.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="games-visual">
+                    <div class="games-image-stack">
+                        <img src="assets/games_main.jpg" alt="Interactive Games & Activities" class="games-img-main">
+                        <div class="glass-info-card">
+                            <span class="highlight-num">100%</span>
+                            <span class="highlight-txt" data-i18n="games-fun-stat">مرح وتفاعل آمن وعائلي</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Interactive Filtering) -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="gallery-tag">معرض أعمالنا</span>
+                <h2 class="section-title" data-i18n="gallery-title">نافذة على إبداعات آرت فريم</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc" data-i18n="gallery-desc">شاهد لقطات من توثيق المؤتمرات، فعاليات الأفراح، وورش العمل الفنية وأنشطتنا المتنوعة.</p>
+            </div>
+
+            <div class="gallery-filter-buttons">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter-all">الكل</button>
+                <button class="filter-btn" data-filter="photo" data-i18n="filter-photo">التصوير والتوثيق</button>
+                <button class="filter-btn" data-filter="academy" data-i18n="filter-academy">رسمة وحكاية</button>
+                <button class="filter-btn" data-filter="games" data-i18n="filter-games">الترفيه والألعاب</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery Item 1 (Photo) -->
+                <div class="gallery-item" data-category="photo">
+                    <img src="assets/gallery_conf_1.jpg" alt="Conference Documentation">
+                    <div class="gallery-overlay">
+                        <span class="item-cat" data-i18n="cat-photo">تصوير وتوثيق</span>
+                        <h4 class="item-title" data-i18n="gallery-t1">توثيق المؤتمر السنوي للتنمية</h4>
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 (Academy) -->
+                <div class="gallery-item" data-category="academy">
+                    <img src="assets/gallery_draw_1.jpg" alt="Drawing Workshop">
+                    <div class="gallery-overlay">
+                        <span class="item-cat" data-i18n="cat-academy">الأكاديمية والورش</span>
+                        <h4 class="item-title" data-i18n="gallery-t2">ورشة الرسم بألوان الأكريليك للكبار</h4>
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 (Photo) -->
+                <div class="gallery-item" data-category="photo">
+                    <img src="assets/gallery_wedding_1.jpg" alt="Wedding Portrait">
+                    <div class="gallery-overlay">
+                        <span class="item-cat" data-i18n="cat-photo">تصوير وتوثيق</span>
+                        <h4 class="item-title" data-i18n="gallery-t3">لقطة سينمائية مميزة لعروسين</h4>
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 (Academy) -->
+                <div class="gallery-item" data-category="academy">
+                    <img src="assets/gallery_music_1.jpg" alt="Music Class">
+                    <div class="gallery-overlay">
+                        <span class="item-cat" data-i18n="cat-academy">الأكاديمية والورش</span>
+                        <h4 class="item-title" data-i18n="gallery-t4">حصة تعليم العزف على البيانو للأطفال</h4>
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 (Games) -->
+                <div class="gallery-item" data-category="games">
+                    <img src="assets/gallery_games_1.jpg" alt="Children Games">
+                    <div class="gallery-overlay">
+                        <span class="item-cat" data-i18n="cat-games">الترفيه والألعاب</span>
+                        <h4 class="item-title" data-i18n="gallery-t5">بطولة الشطرنج والـ Board Games للأطفال</h4>
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 (Academy) -->
+                <div class="gallery-item" data-category="academy">
+                    <img src="assets/gallery_editing_1.jpg" alt="Video Editing Workshop">
+                    <div class="gallery-overlay">
+                        <span class="item-cat" data-i18n="cat-academy">الأكاديمية والورش</span>
+                        <h4 class="item-title" data-i18n="gallery-t6">ورشة مبادئ المونتاج وصناعة المحتوى</h4>
+                        <span class="zoom-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-card">
+                <div class="booking-grid">
+                    <div class="booking-info-panel">
+                        <h2 data-i18n="book-title">تواصل معنا واحجز موعدك الآن</h2>
+                        <p data-i18n="book-desc">سواء كنت ترغب في توثيق مؤتمر، حجز مصور لزفافك، أو التسجيل في أحد ورش الأكاديمية والأنشطة الترفيهية، املأ النموذج وسيتصل بك فريقنا فوراً.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="c-icon">📞</span>
+                                <div>
+                                    <h5 data-i18n="contact-phone">رقم الهاتف</h5>
+                                    <p><a href="tel:01556662697" class="hover-underline">01556662697</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="c-icon">✉️</span>
+                                <div>
+                                    <h5 data-i18n="contact-email">البريد الإلكتروني</h5>
+                                    <p><a href="mailto:artframe.culture@gmail.com" class="hover-underline">artframe.culture@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="c-icon">📍</span>
+                                <div>
+                                    <h5 data-i18n="contact-address">العنوان</h5>
+                                    <p><a href="https://www.google.com/maps/place/Art+Frame/@26.163051,32.7112924,15z/data=!4m6!3m5!1s0x144eb7ef04f3b01b:0x1ff0dd757cef6d21!8m2!3d26.1545858!4d32.7172346!16s%2Fg%2F11h75zdwg9?authuser=2&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" class="hover-underline" data-i18n="contact-address-val">قنا، مصر (اضغط لفتح الخريطة) ↗</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="booking-form-panel">
+                        <form id="bookingForm" novalidate>
+                            <div class="form-group">
+                                <label for="fullName" data-i18n="form-name-label">الاسم بالكامل</label>
+                                <input type="text" id="fullName" class="form-control" required placeholder="أدخل اسمك الكامل">
+                                <span class="error-msg" id="nameError" data-i18n="err-name">يرجى إدخال اسمك بشكل صحيح.</span>
+                            </div>
+
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="phoneNumber" data-i18n="form-phone-label">رقم الهاتف</label>
+                                    <input type="tel" id="phoneNumber" class="form-control" required placeholder="مثال: 0100xxxxxxx">
+                                    <span class="error-msg" id="phoneError" data-i18n="err-phone">يرجى إدخال رقم هاتف صالح.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" data-i18n="form-email-label">البريد الإلكتروني</label>
+                                    <input type="email" id="email" class="form-control" required placeholder="example@mail.com">
+                                    <span class="error-msg" id="emailError" data-i18n="err-email">يرجى إدخال بريد إلكتروني صالح.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="serviceType" data-i18n="form-service-label">الخدمة أو النشاط المطلوبة</label>
+                                <select id="serviceType" class="form-control" required>
+                                    <option value="" disabled selected data-i18n="form-service-opt">اختر الخدمة أو النشاط...</option>
+                                    <optgroup label="خدمات التصوير والتوثيق" data-i18n-label="grp-photography">
+                                        <option value="conference" data-i18n="opt-conf">تصوير مؤتمر وتوثيق جمعيات</option>
+                                        <option value="wedding" data-i18n="opt-wedding">تصوير زفاف ومناسبة خاصة</option>
+                                    </optgroup>
+                                    <optgroup label="برنامج رسمة وحكاية" data-i18n-label="grp-academy">
+                                        <option value="drawing" data-i18n="opt-drawing">تعليم الرسم والفنون</option>
+                                        <option value="music" data-i18n="opt-music">تعليم الموسيقى والعزف</option>
+                                        <option value="photography-workshop" data-i18n="opt-photo-wk">ورشة التصوير الفوتوغرافي</option>
+                                        <option value="editing-workshop" data-i18n="opt-edit-wk">ورشة المونتاج وصناعة الفيديو</option>
+                                    </optgroup>
+                                    <optgroup label="الترفيه والألعاب" data-i18n-label="grp-games">
+                                        <option value="kids-games" data-i18n="opt-kids-games">ألعاب وأنشطة أطفال</option>
+                                        <option value="adults-games" data-i18n="opt-adults-games">تحديات وألعاب كبار وشباب</option>
+                                    </optgroup>
+                                </select>
+                                <span class="error-msg" id="serviceError" data-i18n="err-service">يرجى تحديد الخدمة المطلوبة.</span>
+                            </div>
+
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="ageGroup" data-i18n="form-age-label">الفئة العمرية</label>
+                                    <select id="ageGroup" class="form-control" required>
+                                        <option value="" disabled selected data-i18n="form-age-opt">اختر الفئة...</option>
+                                        <option value="kids" data-i18n="opt-kids">أطفال (من سن 5 إلى 12)</option>
+                                        <option value="youth" data-i18n="opt-youth">شباب (من سن 13 إلى 20)</option>
+                                        <option value="adults" data-i18n="opt-adults">كبار (فوق 20 سنة)</option>
+                                    </select>
+                                    <span class="error-msg" id="ageError" data-i18n="err-age">يرجى اختيار الفئة العمرية.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookingDate" data-i18n="form-date-label">التاريخ المقترح</label>
+                                    <input type="date" id="bookingDate" class="form-control" required>
+                                    <span class="error-msg" id="dateError" data-i18n="err-date">يرجى اختيار تاريخ الحجز.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="notes" data-i18n="form-notes-label">تفاصيل إضافية أو ملاحظات</label>
+                                <textarea id="notes" class="form-control" rows="3" placeholder="أدخل تفاصيل طلبك أو أسئلتك..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                                <span class="submit-txt" data-i18n="form-btn-submit">إرسال الطلب الآن</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <span class="close-lightbox" id="closeLightbox">&times;</span>
+        <div class="lightbox-content-wrap">
+            <img src="" alt="Zoomed View" id="lightboxImg" class="lightbox-img">
+            <h4 id="lightboxTitle" class="lightbox-title"></h4>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Toast -->
+    <div class="toast-message" id="toastMsg">
+        <span class="toast-icon">✓</span>
+        <span class="toast-text" id="toastText" data-i18n="toast-success">تم استلام طلبك بنجاح! سنتواصل معك قريباً.</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container footer-container">
+            <div class="footer-col-brand">
+                <a href="#" class="logo-wrap footer-logo">
+                    <img src="assets/logo.jpg" alt="Art Frame Logo" class="logo-img-tag">
+                    <div class="logo">
+                        <span class="logo-text">ART <span class="logo-highlight">FRAME</span></span>
+                        <span class="logo-sub" data-i18n="logo-sub">آرت فريم</span>
+                    </div>
+                </a>
+                <p class="footer-brand-desc" data-i18n="footer-desc">نحن في آرت فريم نجمع بين فن تصوير الذكريات والفعاليات وبين دعم الأنشطة الفنية الإبداعية التي تنمي وتصقل المواهب لجميع الأعمار.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Facebook">🔵</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                    <a href="#" class="social-icon" aria-label="YouTube">🎥</a>
+                </div>
+            </div>
+
+            <div class="footer-col-links">
+                <h4 class="footer-title" data-i18n="footer-links-title">روابط سريعة</h4>
+                <ul>
+                    <li><a href="#hero" data-i18n="nav-home">الرئيسية</a></li>
+                    <li><a href="#services" data-i18n="nav-services">الخدمات</a></li>
+                    <li><a href="#academy" data-i18n="nav-academy">برنامج رسمة وحكاية</a></li>
+                    <li><a href="#games" data-i18n="nav-games">الترفيه والألعاب</a></li>
+                    <li><a href="#gallery" data-i18n="nav-gallery">معرض الأعمال</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col-contact">
+                <h4 class="footer-title" data-i18n="footer-contact-title">مواعيد العمل وتواصلنا</h4>
+                <p class="working-hours">
+                    <strong data-i18n="footer-hours-label">ساعات العمل:</strong><br>
+                    <span data-i18n="footer-hours-val">يومياً من الساعة 10:00 صباحاً وحتى 10:00 مساءً</span>
+                </p>
+                <p class="footer-copy" data-i18n="footer-copy">&copy; 2026 آرت فريم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
